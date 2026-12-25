@@ -1,0 +1,17 @@
+# Private / local overrides (never commit real API keys)
+.env
+.env.*
+*.local.js
+*.private.js
+config.local.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies & temp outputs
+node_modules/
+*.log
+*.zip

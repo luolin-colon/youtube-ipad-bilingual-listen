@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "句读 Cadence · YouTube 双语逐句精听插件",
+  "version": "3.5.0",
+  "description": "纯净透明包豪斯粗黑体中英双语字幕 + 悬浮球（首句秒译 / 滑选短语 / 单句循环 / 全屏复习仓 & 免VPN复习页）。",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://m.youtube.com/*",
+    "https://cn.bing.com/*",
+    "https://www.bing.com/*",
+    "https://*/*",
+    "http://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*",
+        "https://cn.bing.com/*",
+        "https://www.bing.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
