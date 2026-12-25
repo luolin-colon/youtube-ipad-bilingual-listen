@@ -4,6 +4,7 @@
 // @version      3.5.0
 // @description  纯净透明包豪斯粗黑体中英双语字幕 + 带进度环悬浮球（首句秒出中文 / 手指滑选存短语 / 单点存单词 / 一键存单句 / 全屏毛玻璃复习仓 & 免VPN复习入口）。
 // @author       Cadence Studio
+// @license      MIT
 // @match        https://www.youtube.com/*
 // @match        https://m.youtube.com/*
 // @match        https://cn.bing.com/*

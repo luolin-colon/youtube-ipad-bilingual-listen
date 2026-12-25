@@ -5,8 +5,11 @@
 > **专为 iPad Safari 与桌面浏览器打造的 YouTube 中英双语字幕 & 英语精听单文件插件（无侧边栏 · 透明大字幕 · 悬浮球 · 滑选短语 · 免 VPN 复习仓）。**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![GreasyFork](https://img.shields.io/badge/GreasyFork-One--Click%20Install-670000.svg)](https://greasyfork.org/zh-CN/scripts/612909-%E5%8F%A5%E8%AF%BB-cadence-youtube-%E6%9E%81%E7%AE%80%E6%82%AC%E6%B5%AE%E7%90%83%E5%8F%8C%E8%AF%AD%E5%AD%97%E5%B9%95-v3-5)
 [![Platform: iPad Safari | Chrome | Edge | Orion](https://img.shields.io/badge/Platform-iPad%20Safari%20%7C%20Chrome%20%7C%20Edge%20%7C%20Orion-4b86ff)](#installation)
 [![Zero Backend](https://img.shields.io/badge/Backend-Zero%20Server%20Required-38d39f)](#why-yt-bilingual-listen)
+
+> **⚡ One-Click Install / 一键安装（GreasyFork）**：[句读 Cadence · YouTube 极简悬浮球双语字幕 v3.5](https://greasyfork.org/zh-CN/scripts/612909-%E5%8F%A5%E8%AF%BB-cadence-youtube-%E6%9E%81%E7%AE%80%E6%82%AC%E6%B5%AE%E7%90%83%E5%8F%8C%E8%AF%AD%E5%AD%97%E5%B9%95-v3-5)
 
 ---
 
@@ -57,7 +60,7 @@ Most YouTube dual-subtitle extensions are desktop-only and break on **iPad Safar
 ### Option 1: iPad Safari (Recommended — Standalone, No PC Needed After Install)
 1. Install the free open-source **[Userscripts](https://apps.apple.com/app/userscripts/id1463298887)** (or **Stay**) extension from the iPad App Store.
 2. Go to iPad **Settings → Safari → Extensions → Userscripts**, toggle **Allow Extension** ON, and set **All Websites** (or `youtube.com` & `cn.bing.com`) to **Allow**.
-3. Save [`yt-bilingual-listen.user.js`](./yt-bilingual-listen.user.js) into the folder selected in the Userscripts app (make sure the filename ends with `.user.js`).
+3. Install directly from **[GreasyFork (One-Click Install)](https://greasyfork.org/zh-CN/scripts/612909-%E5%8F%A5%E8%AF%BB-cadence-youtube-%E6%9E%81%E7%AE%80%E6%82%AC%E6%B5%AE%E7%90%83%E5%8F%8C%E8%AF%AD%E5%AD%97%E5%B9%95-v3-5)**, or save [`yt-bilingual-listen.user.js`](./yt-bilingual-listen.user.js) into the folder selected in the Userscripts app (make sure the filename ends with `.user.js`).
 4. Open `https://www.youtube.com` in Safari, open any video, and tap the floating orb on the edge of the screen.
 
 ### Option 2: Desktop Chrome / Edge / iPad Orion Browser (Manifest V3 Extension)
